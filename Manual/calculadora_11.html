@@ -1,0 +1,50 @@
+<html>
+    <body>
+        <script>
+            //Aplicação calculadora dinmaica.
+
+            //queremos um numero inical
+            //Queremos um numero sinal (tipo de operação)
+            //Querremos um numero final
+
+            var numeroInicial = prompt("Informe o primeiro numero..");
+
+            var sinal = prompt("Informe o sinal da sua operação...");
+
+            while(sinal != "-" && sinal != "+" && sinal != "/" && sinal != "*"){
+                alert("Porfavor informe um sinal válido...");
+                 var sinal = prompt("Informe o sinal da sua operação...");
+
+
+
+
+                 // ! = diferente
+                 // && = e
+                 // || = ou
+            } 
+
+            
+
+            var numeroFinal= prompt("Informe o numero final...");
+
+            //parseInt = converte string para numero inteiro
+            numeroInicial = parseInt(numeroInicial);
+            numeroFinal = parseInt(numeroFinal);
+
+            var resultadoFinal;
+            if (sinal == "+"){
+                resultadoFinal = numeroFinal + numeroInicial;
+
+            }else if(sinal == "-"){
+                resultadoFinal = numeroFinal - numeroInicial;
+
+            }else if(sinal == "/"){
+                resultadoFinal = numeroFinal / numeroInicial;
+            }else if(sinal == "*"){
+                resultadoFinal = numeroFinal * numeroInicial;
+            }
+
+            alert("O resultado final é: "+ resultadoFinal);
+        </script>
+    </body>
+</html>

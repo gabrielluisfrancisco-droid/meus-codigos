@@ -1,0 +1,46 @@
+<html>
+    <body>
+        <script>
+            let Nome_aluno = prompt("Digite seu nome: ");
+            let nota = Number(prompt("Digite a nota: "));
+            let nota2 = Number(prompt("Digite a nota: "));
+            let nota3 = Number(prompt("Digite a nota: "));
+
+            let media = (nota + nota2 + nota3) / 3
+            console.log(media)
+            
+            if (media >= 7){
+                console.log("Voce foi aprovado")
+
+            } else if (media <= 5 ){
+                console.log("Recuperação")
+            }else{
+                console.log("Reprovado")
+            } 
+
+            console.log(`${Nome_aluno} sua nota é: ${media}`)
+            
+            
+
+        </script>
+    </body>
+</html>
+
+
+
+
+Nome_aluno = input("Nome do aluno: ")
+Nota = float(input("primeira nota: "))
+Nota2 = float(input("Segunda nota: "))
+Nota3 = float(input("Terceira nota: "))
+
+Media = float(Nota + Nota2 + Nota3) / 3
+
+if Media >= 7:
+    print(f"Aprovado,{Nome_aluno} sua nota é: {Media}")
+
+elif Media >= 5 < 7:
+    print(f"Recuperção,{Nome_aluno} sua nota é: {Media}")
+
+else:
+    print(f"Reprovado,{Nome_aluno} sua nota é: {Media}")

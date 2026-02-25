@@ -1,0 +1,23 @@
+Document Object Model = Modelo de objeto do Documento.
+e uma fomra de representarção do cdocumento (paguna wb).
+Atraves do javaScript conseguimos acessar o DOM e manipular o nosso documento 
+
+
+
+Tipos de dados que conseguimos acessar 
+Document: O prorio documento.
+Node: Um nó de algum objeto.(Ex: <div><p></p></div>)
+Elemnto: O elemnto de forma individal que podemos acessar. (divs, p, span, etc..)
+
+
+
+Como manipular o DOM?
+Funções do proprio javaScript direto do navegador
+getElementByld(), querySlector() etc..
+
+
+É importyante falar que o DOM é uma forma de representar o documento e não se limite apenas a JavaScript.
+ Apesar de qyue na maioria das vezes é utilizado de tal forma.
+
+
+ 
